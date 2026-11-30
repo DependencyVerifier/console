@@ -20,7 +20,7 @@
     "@symfony/ux-turbo": "file:vendor/symfony/ux-turbo/assets",
     "@tailwindcss/vite": "^4.3.5",
     "@types/jquery": "^3",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "chart.js": "^4.5.0",
     "tailwindcss": "^4.3.5",
     "tom-select": "^2.2.2",
