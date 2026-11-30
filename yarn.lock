@@ -290,40 +290,29 @@ __metadata:
 
 "@symfony/ux-autocomplete@file:vendor/symfony/ux-autocomplete/assets::locator=depverify-console%40workspace%3A.":
   version: 3.7.2
-  resolution: "@symfony/ux-autocomplete@file:vendor/symfony/ux-autocomplete/assets#vendor/symfony/ux-autocomplete/assets::hash=d48569&locator=depverify-console%40workspace%3A."
-  peerDependencies:
-    "@hotwired/stimulus": ^3.0.0
-    tom-select: ^2.2.2
-  checksum: 10c0/f4159b1e18bf3eedd46d6f3be490a95a8e228473ba726f71ab4699f15b581cbae9c4d88f655a29cfea4eeed8bf54415e2d5d88e5f39e8bd9d549c8213c09e6ae
+  resolution: "@symfony/ux-autocomplete@file:vendor/symfony/ux-autocomplete/assets#vendor/symfony/ux-autocomplete/assets::hash=d98561&locator=depverify-console%40workspace%3A."
+  checksum: 10c0/02464ff8edb09c33c436ff3089335c87d5938aadf7daa2616fb5ca7813d9483ba49c90e179a37710a7499e27210a415f8696821ceb046db8fbd86634b996f0cc
   languageName: node
   linkType: hard
 
 "@symfony/ux-chartjs@file:vendor/symfony/ux-chartjs/assets::locator=depverify-console%40workspace%3A.":
   version: 3.7.0
-  resolution: "@symfony/ux-chartjs@file:vendor/symfony/ux-chartjs/assets#vendor/symfony/ux-chartjs/assets::hash=2f9e23&locator=depverify-console%40workspace%3A."
-  peerDependencies:
-    "@hotwired/stimulus": ^3.0.0
-    chart.js: ^3.4.1 || ^4.0
-  checksum: 10c0/33bc856e97b9c66a3fb12808036e5591e74c60ef3ea06f2726aaa8d9d4fdfae4a3f903cb61abc77087b8725322c39744409da35f86201bddfac1006625bc6e60
+  resolution: "@symfony/ux-chartjs@file:vendor/symfony/ux-chartjs/assets#vendor/symfony/ux-chartjs/assets::hash=268e3e&locator=depverify-console%40workspace%3A."
+  checksum: 10c0/1a506d5289aee15fe0f6ac6dd6e7fe4c4c366cf2c9a90091540a8e6e1258761c22ec64405b691f6992e22aa77362919ef5a1f2fa88a8e41448009ed32108bd3f
   languageName: node
   linkType: hard
 
 "@symfony/ux-live-component@file:vendor/symfony/ux-live-component/assets::locator=depverify-console%40workspace%3A.":
   version: 3.7.2
-  resolution: "@symfony/ux-live-component@file:vendor/symfony/ux-live-component/assets#vendor/symfony/ux-live-component/assets::hash=100973&locator=depverify-console%40workspace%3A."
-  peerDependencies:
-    "@hotwired/stimulus": ^3.0.0
-  checksum: 10c0/401ffbee85fc31d304f72c787561092bfe24dac7ba4d83dd2e5fab1500d0ccce7755a8b029bf9295779385cd270cd113d5e95eedf1fc0695723e1dfe48c353b6
+  resolution: "@symfony/ux-live-component@file:vendor/symfony/ux-live-component/assets#vendor/symfony/ux-live-component/assets::hash=97d4f9&locator=depverify-console%40workspace%3A."
+  checksum: 10c0/a5c2f4cbb8d91157748b7ad405200e7ca08f649eb8d6066f12452c33665a9e61738cc89712f13a0e4364fb441901110fba63fce3c83509177ac69feca83801a3
   languageName: node
   linkType: hard
 
 "@symfony/ux-turbo@file:vendor/symfony/ux-turbo/assets::locator=depverify-console%40workspace%3A.":
   version: 3.7.0
-  resolution: "@symfony/ux-turbo@file:vendor/symfony/ux-turbo/assets#vendor/symfony/ux-turbo/assets::hash=32f986&locator=depverify-console%40workspace%3A."
-  peerDependencies:
-    "@hotwired/stimulus": ^3.0.0
-    "@hotwired/turbo": ^7.1.0 || ^8.0
-  checksum: 10c0/b6d23da8550365be8420764c15b135459716043b41f29f71bbd4dfa8d74af2aa60995bec17370ed6e612e436fad08717af9d482d9bb0085e59162648e6f37b76
+  resolution: "@symfony/ux-turbo@file:vendor/symfony/ux-turbo/assets#vendor/symfony/ux-turbo/assets::hash=8d691c&locator=depverify-console%40workspace%3A."
+  checksum: 10c0/3fb990425499ed15f7eb87ad0593e42699bdd9205ae4dc138c0f7021d9674161be77f6e10f76cb6afc885e890140fe70ee656a4d1347fb3f0caadd0b5beed9d3
   languageName: node
   linkType: hard
 
@@ -688,19 +677,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"datatables.net-dt@npm:^3.1.5":
-  version: 3.1.5
-  resolution: "datatables.net-dt@npm:3.1.5"
+"datatables.net-dt@npm:^3.1.6":
+  version: 3.1.6
+  resolution: "datatables.net-dt@npm:3.1.6"
   dependencies:
-    datatables.net: "npm:3.1.5"
-  checksum: 10c0/33a0381387f0918ff14fbba659555e399c41f241ffa7138a857fe9db32ebd95b69fff2d0075aec23985be1a3525d6d638a8f5c802019f4764688d0d27a9904b6
+    datatables.net: "npm:3.1.6"
+  checksum: 10c0/3dde951a3cab08d1f7758327d926e17248616efe648dc008f274bcb43a7bdf69914161988af25aa8457d4a1a39aff01dcf01defe28b350b4b9208e64011c9600
   languageName: node
   linkType: hard
 
-"datatables.net@npm:3.1.5":
-  version: 3.1.5
-  resolution: "datatables.net@npm:3.1.5"
-  checksum: 10c0/0e94fab9da78a05f755c5d2983cc63632a6ef91ff4fa4c4d2b35bda91f8a8cc68185d7595308fc4429a50ebbeed4b969a41d25a51f612f1c6fa952b7adddd98b
+"datatables.net@npm:3.1.6":
+  version: 3.1.6
+  resolution: "datatables.net@npm:3.1.6"
+  checksum: 10c0/7af16791886d3d4344f51d7202167acf7ebe8c75358f20762861eb6b871ddfdf8dc4557c242944697ff947ec527161b2db6b8f1fc870f2e914891005e507c383
   languageName: node
   linkType: hard
 
@@ -721,7 +710,7 @@ __metadata:
     "@types/jquery": "npm:^3"
     "@types/node": "npm:^26.6.6"
     chart.js: "npm:^4.5.0"
-    datatables.net-dt: "npm:^3.1.5"
+    datatables.net-dt: "npm:^3.1.6"
     jquery: "npm:^3"
     tailwindcss: "npm:^4.3.5"
     tom-select: "npm:^2.2.2"
