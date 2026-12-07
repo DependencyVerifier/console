@@ -126,7 +126,7 @@ RUN composer install --no-cache --prefer-dist --no-dev --no-autoloader --no-scri
 # and Tailwind scans templates/ for its classes. Same Node as the dev `node` service (compose.override.yaml). Built once
 # on the platform of the builder: the assets do not depend on the architecture, so a multi-arch build never runs yarn
 # under emulation.
-FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS frankenphp_prod_assets
+FROM --platform=$BUILDPLATFORM node:25-alpine@sha256:bdf2cca6fe3dabd014ea60163eca3f0f7015fbd5c7ee1b0e9ccb4ced6eb02ef4 AS frankenphp_prod_assets
 
 WORKDIR /app
 
